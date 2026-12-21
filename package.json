@@ -6,8 +6,7 @@
   "scripts": {
     "test": "bun test",
     "typecheck": "tsc --noEmit",
-    "lint": "biome check .",
-    "check:always-fails": "echo 'fails on purpose' && exit 1"
+    "lint": "biome check ."
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
