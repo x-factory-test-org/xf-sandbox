@@ -18,3 +18,8 @@ export function divide(a: number, b: number): number {
   if (b === 0) throw new Error("Division by zero");
   return a / b;
 }
+
+/** Returns the additive inverse of a number. */
+export function negate(a: number): number {
+  return -a;
+}
