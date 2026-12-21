@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { add, divide, multiply, subtract } from "./calculator.ts";
+import { add, divide, half, multiply, subtract } from "./calculator.ts";
 
 describe("calculator", () => {
   test("adds", () => expect(add(2, 3)).toBe(5));
@@ -7,4 +7,6 @@ describe("calculator", () => {
   test("multiplies", () => expect(multiply(4, 3)).toBe(12));
   test("divides", () => expect(divide(12, 4)).toBe(3));
   test("refuses division by zero", () => expect(() => divide(1, 0)).toThrow("Division by zero"));
+  test("halves an even number", () => expect(half(4)).toBe(2));
+  test("halves an odd number", () => expect(half(3)).toBe(1.5));
 });
