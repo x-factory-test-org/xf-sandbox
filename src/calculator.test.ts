@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { add, divide, multiply, subtract } from "./calculator.ts";
+import { add, divide, median, multiply, subtract } from "./calculator.ts";
 
 describe("calculator", () => {
   test("adds", () => expect(add(2, 3)).toBe(5));
@@ -7,4 +7,7 @@ describe("calculator", () => {
   test("multiplies", () => expect(multiply(4, 3)).toBe(12));
   test("divides", () => expect(divide(12, 4)).toBe(3));
   test("refuses division by zero", () => expect(() => divide(1, 0)).toThrow("Division by zero"));
+  test("medians odd-length arrays", () => expect(median([3, 1, 2])).toBe(2));
+  test("medians even-length arrays", () => expect(median([4, 1, 3, 2])).toBe(2.5));
+  test("refuses empty arrays", () => expect(() => median([])).toThrow("Median of an empty array"));
 });
