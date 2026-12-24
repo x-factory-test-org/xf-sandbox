@@ -13,6 +13,11 @@ export function multiply(a: number, b: number): number {
   return a * b;
 }
 
+/** Raises a number to the third power. */
+export function cube(n: number): number {
+  return n ** 3;
+}
+
 /** Divides a by b. Throws on division by zero. */
 export function divide(a: number, b: number): number {
   if (b === 0) throw new Error("Division by zero");
