@@ -13,6 +13,11 @@ export function multiply(a: number, b: number): number {
   return a * b;
 }
 
+/** Doubles a number. */
+export function double(n: number): number {
+  return n * 2;
+}
+
 /** Divides a by b. Throws on division by zero. */
 export function divide(a: number, b: number): number {
   if (b === 0) throw new Error("Division by zero");
