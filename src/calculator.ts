@@ -18,3 +18,8 @@ export function divide(a: number, b: number): number {
   if (b === 0) throw new Error("Division by zero");
   return a / b;
 }
+
+/** Returns the larger of two numbers. */
+export function maximum(a: number, b: number): number {
+  return Math.max(a, b);
+}
