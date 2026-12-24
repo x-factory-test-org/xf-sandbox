@@ -18,3 +18,9 @@ export function divide(a: number, b: number): number {
   if (b === 0) throw new Error("Division by zero");
   return a / b;
 }
+
+/** Returns the square root of x. Throws on negative input. */
+export function squareRoot(x: number): number {
+  if (x < 0) throw new Error("Negative input");
+  return Math.sqrt(x);
+}
