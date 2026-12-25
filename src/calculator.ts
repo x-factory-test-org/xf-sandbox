@@ -18,3 +18,8 @@ export function divide(a: number, b: number): number {
   if (b === 0) throw new Error("Division by zero");
   return a / b;
 }
+
+/** Returns the average of two numbers. */
+export function average(a: number, b: number): number {
+  return (a + b) / 2;
+}
