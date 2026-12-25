@@ -1,0 +1,11 @@
+# X-Factory's settings for this repo. Changing them takes a pull request.
+version: 1
+checks: 
+  - name: test
+    command: bun run test
+  - name: typecheck
+    command: bun run typecheck
+  - name: lint
+    command: bun run lint
+  - name: always-fails
+    command: "false"
