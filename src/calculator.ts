@@ -18,3 +18,8 @@ export function divide(a: number, b: number): number {
   if (b === 0) throw new Error("Division by zero");
   return a / b;
 }
+
+/** Returns half of a number. */
+export function half(a: number): number {
+  return a / 2;
+}
