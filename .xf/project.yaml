@@ -1,0 +1,9 @@
+# X-Factory's settings for this repo. Changing them takes a pull request.
+version: 1
+reviewWorker: 
+  agent: claude-code
+  model: opus
+  effort: high
+  skills: 
+    - xf-review
+    - code-review
